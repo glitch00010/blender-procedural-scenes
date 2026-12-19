@@ -1,0 +1,7 @@
+*.blend
+*.blend1
+*.log
+*.mp4
+*_f[0-9][0-9][0-9].png
+examples/*.png
+__pycache__/
